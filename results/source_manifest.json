@@ -1,0 +1,674 @@
+[
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/015/sc020150.21d.Z",
+    "path": "data/20210115.rinex.Z",
+    "size": 2397185,
+    "sha256": "ce0edf28aea95796cc7ff7e8c48dff8a70343a56547328362aeb022e2449952b",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:28.224503+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2140/igs21405.sp3.Z",
+    "path": "data/20210115.sp3.Z",
+    "size": 97075,
+    "sha256": "950888d2a9143c2d070a6fe9d2b711b4892c633050e21d6898cb2f64bec6d71a",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:28.068396+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210115&end_date=20210115&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210115.noaa.json",
+    "size": 18154,
+    "sha256": "1fae290e69522599de1618e78a48ad71a23d9038c6580b09f47121d0a96a3f26",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:28.241082+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/019/sc020190.21d.Z",
+    "path": "data/20210119.rinex.Z",
+    "size": 2395899,
+    "sha256": "c45727a0fdf4df01b23356511dcf00a2a78971edfec7821729b480d7b6ae2164",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:28.259266+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2141/igs21412.sp3.Z",
+    "path": "data/20210119.sp3.Z",
+    "size": 96915,
+    "sha256": "084fe0c160a7358c9f4825a4ed49fc46a98230a1a3ed5b0044666d7bb46a7043",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:28.235068+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210119&end_date=20210119&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210119.noaa.json",
+    "size": 18206,
+    "sha256": "75ebf90a289596cff006cce4dcd7ea226d95ae6f5ff21641c2a5a268f3ad2025",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:28.573544+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/020/sc020200.21d.Z",
+    "path": "data/20210120.rinex.Z",
+    "size": 2392027,
+    "sha256": "ccb691a5bac77c4a88ff0b68bcdc5320d23d711bf16fd168988b0a533f3f63cc",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:28.553405+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2141/igs21413.sp3.Z",
+    "path": "data/20210120.sp3.Z",
+    "size": 97407,
+    "sha256": "29b2a884fd8fb1bddf04e306de6623bbfc5351c64bac33f230359f531d8ada15",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:28.394728+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210120&end_date=20210120&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210120.noaa.json",
+    "size": 18212,
+    "sha256": "430dce855e5c27b6ba8915a0b6fc690fad1cfc15da2afc6b0f1df666b097bda7",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:28.547229+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/021/sc020210.21d.Z",
+    "path": "data/20210121.rinex.Z",
+    "size": 2357039,
+    "sha256": "9798060b6a706b5e527c5665a9839ef126979fdd612a966df3d0abc2447d69f8",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:28.728341+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2141/igs21414.sp3.Z",
+    "path": "data/20210121.sp3.Z",
+    "size": 96709,
+    "sha256": "2f1eb0c2015372b601255816affa19771d9a1b416f8464ce547482fe27ea4d00",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:28.703746+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210121&end_date=20210121&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210121.noaa.json",
+    "size": 18173,
+    "sha256": "aa637cc6527fa1a9e1e3263f24a72b3058737cdf5d07597e0b8a614d351a4f67",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:28.845481+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/022/sc020220.21d.Z",
+    "path": "data/20210122.rinex.Z",
+    "size": 2356761,
+    "sha256": "892003ee6248571772e968a2772dccbc15e4fe23fc533efa3161ed968cb6f265",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:28.888415+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2141/igs21415.sp3.Z",
+    "path": "data/20210122.sp3.Z",
+    "size": 97265,
+    "sha256": "547517f2d78a60cd0d9d5b2d4fc837d73ec17473b978635ff2aafb50072490b7",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:28.858984+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210122&end_date=20210122&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210122.noaa.json",
+    "size": 18144,
+    "sha256": "6a7c80c9b3ae7d3971bbefa5f5c1e187aa90be68e6b1698a80c367b8dcfb30b6",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.039597+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/023/sc020230.21d.Z",
+    "path": "data/20210123.rinex.Z",
+    "size": 2380865,
+    "sha256": "0090f8183ae17fb55b0c07977740cc0c7617a848e87a0f9625a77257d7184e13",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.191703+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2141/igs21416.sp3.Z",
+    "path": "data/20210123.sp3.Z",
+    "size": 97217,
+    "sha256": "d79339e9b26c25d2eba8f9e46362e8e4e174d60a321d311614b7e0afbc8bf7bc",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.016827+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210123&end_date=20210123&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210123.noaa.json",
+    "size": 18145,
+    "sha256": "113b389b5cb4da93ff47924ba2664810982d54228fabaa141e1b732f9dcd64c1",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.205896+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/024/sc020240.21d.Z",
+    "path": "data/20210124.rinex.Z",
+    "size": 2422177,
+    "sha256": "953920439e29d59a621ff513f7fb1bcc404a1f4d5ecd2e4a9e39bfa2491b293c",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.353946+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2142/igs21420.sp3.Z",
+    "path": "data/20210124.sp3.Z",
+    "size": 97273,
+    "sha256": "0d8da4c44189048503f514b71964bbfed4b0ef280d8b4ec07947c9693331f8b7",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.249770+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210124&end_date=20210124&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210124.noaa.json",
+    "size": 18144,
+    "sha256": "7fae4a7331563de8dec6daa98eb13d2119210f9625bf2bbc5e247357558b215c",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.491477+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/025/sc020250.21d.Z",
+    "path": "data/20210125.rinex.Z",
+    "size": 2361863,
+    "sha256": "428a08692252018293394e6363b871bd6400b437256e5aea1ae893ed78c50ce3",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.556207+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2142/igs21421.sp3.Z",
+    "path": "data/20210125.sp3.Z",
+    "size": 97171,
+    "sha256": "bb5cce11f96f8a0da1fe340344b0eed9b1991237a5c7d8d41a4b9fccde7867e8",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.421246+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210125&end_date=20210125&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210125.noaa.json",
+    "size": 18153,
+    "sha256": "17ce911ceabcbe5b50cbf0c56461d9ce2423ea16456ae20b093eb8a7cc174d48",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.710980+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/026/sc020260.21d.Z",
+    "path": "data/20210126.rinex.Z",
+    "size": 2362855,
+    "sha256": "9b5b8b082daf5b3823fb83799b3762fb15e522d9618dff830154c0b18c5fa2c6",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.799243+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2142/igs21422.sp3.Z",
+    "path": "data/20210126.sp3.Z",
+    "size": 97135,
+    "sha256": "2a6a897d8b82b88abc87d02e47b28d2bc46f2bc9c11ca230e03e505a993f17b3",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.647568+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210126&end_date=20210126&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210126.noaa.json",
+    "size": 18142,
+    "sha256": "41be60a5fdaca4cdccf8575aeb5c14ec1d5936fbd3698cbb37e3957c70a24e3f",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.836928+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/027/sc020270.21d.Z",
+    "path": "data/20210127.rinex.Z",
+    "size": 2411263,
+    "sha256": "86dc846250d6ed815ac0ead3836c07322095b1829b2fcb0602a98998e87fa054",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.984655+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2142/igs21423.sp3.Z",
+    "path": "data/20210127.sp3.Z",
+    "size": 97337,
+    "sha256": "6ffd27c24351e4cec952a9eac48db7ff5ec40bd24dc1ae5080abbcfa303602b2",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:29.869946+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210127&end_date=20210127&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210127.noaa.json",
+    "size": 18139,
+    "sha256": "96dd7b48bc8b0e569a46816358012a082a205a7c25526eea1c742e4ee59612e4",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:30.138549+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/028/sc020280.21d.Z",
+    "path": "data/20210128.rinex.Z",
+    "size": 2397333,
+    "sha256": "5aa7f9504bbc9ef2ac1d6121a8db3d23000ca776f8be524cfced821ddd9c5068",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:30.164282+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2142/igs21424.sp3.Z",
+    "path": "data/20210128.sp3.Z",
+    "size": 96511,
+    "sha256": "efecf150ecc492d0e911cdf26ca8eded836cb9ea52bffcffd8ddefd2f67f7177",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:30.029448+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210128&end_date=20210128&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210128.noaa.json",
+    "size": 18150,
+    "sha256": "e341768ac097616ad6d65bdbde97def60d39ea04d08050f0a912e5a02963ce1b",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:30.373392+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/029/sc020290.21d.Z",
+    "path": "data/20210129.rinex.Z",
+    "size": 2314273,
+    "sha256": "87557af1d794c51cc5bf4b19a9d5d832f6b8d4f2f43765d68f56fcef0a4ea4bd",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:30.359746+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2142/igs21425.sp3.Z",
+    "path": "data/20210129.sp3.Z",
+    "size": 96677,
+    "sha256": "3ae5c058e051d2d8331609bbc1abb58da471a209e085aff126fd795a75e9acd9",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:30.288312+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210129&end_date=20210129&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210129.noaa.json",
+    "size": 18147,
+    "sha256": "719f23769efe6c6a3eccae30cb148146492a16c3dc5dffd59b52b377f3bb32a8",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:30.498857+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/030/sc020300.21d.Z",
+    "path": "data/20210130.rinex.Z",
+    "size": 2369021,
+    "sha256": "c030040f52ab1458d1b5e71e75c330355dbc00ceea57e9a1db2d3aac398013d2",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:30.617400+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2142/igs21426.sp3.Z",
+    "path": "data/20210130.sp3.Z",
+    "size": 97213,
+    "sha256": "6ac9fe409f0e32f2f81bc7eb4f6515d0974b66c7dae97fd77986fa4b9f085128",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:30.515504+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210130&end_date=20210130&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210130.noaa.json",
+    "size": 18117,
+    "sha256": "4e387e9e2b7f4be7c569b0d3597510d98a0b170a563082836f78c28b2dcb9954",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:30.666573+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/031/sc020310.21d.Z",
+    "path": "data/20210131.rinex.Z",
+    "size": 2361035,
+    "sha256": "cd95fc05b97bd69adff73fecdf88ed729c40349d6cffed352be13682393e707b",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:30.811711+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2143/igs21430.sp3.Z",
+    "path": "data/20210131.sp3.Z",
+    "size": 97129,
+    "sha256": "8cc29a9672fac7f27500f11e88525abf63418a6b84f7c3db3d37c870e6078763",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:30.711277+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210131&end_date=20210131&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210131.noaa.json",
+    "size": 18133,
+    "sha256": "f79f027a6dcc649b969613226156d04b9bd7839d7b17bf547e31926dced999c2",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:30.958553+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/032/sc020320.21d.Z",
+    "path": "data/20210201.rinex.Z",
+    "size": 2366409,
+    "sha256": "eb86836c0a1f929752ebd2d55ac2945d4238339f079a6d42fb1739ebe9d60302",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:31.010286+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2143/igs21431.sp3.Z",
+    "path": "data/20210201.sp3.Z",
+    "size": 97073,
+    "sha256": "3c127b7ff6bd9813931426d963b4df4e8433059dc8013eacf804091d1006c677",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:30.873957+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210201&end_date=20210201&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210201.noaa.json",
+    "size": 18122,
+    "sha256": "39840fc21672c0ecb8dcd3c3a841321af461ab47bb4d5594d77b1e5f3ce8614b",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:31.115623+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/033/sc020330.21d.Z",
+    "path": "data/20210202.rinex.Z",
+    "size": 2356613,
+    "sha256": "5e7cd5a759edf8ff128d89bdf29e434137b353bf812e58f637bdff09ac1fe337",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:33.030596+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2143/igs21432.sp3.Z",
+    "path": "data/20210202.sp3.Z",
+    "size": 97153,
+    "sha256": "8093f42bcb262bcb23f8e762be548b1842928813cf1084d86601b360d24d9aa7",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:31.120747+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210202&end_date=20210202&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210202.noaa.json",
+    "size": 18139,
+    "sha256": "b45ea1a18fd90c532037b3ffe814ee201a826d3107acf2c0cf5cc98baba971b1",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:31.292039+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/034/sc020340.21d.Z",
+    "path": "data/20210203.rinex.Z",
+    "size": 2373341,
+    "sha256": "a8eb16fee4541fe3a546994f8d1f6bcd6ad8c5bec89a735dcea6ef1855f2e149",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:32.017336+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2143/igs21433.sp3.Z",
+    "path": "data/20210203.sp3.Z",
+    "size": 97039,
+    "sha256": "5c4958267695494d04ef92cbfd0220dd3e0e32bdc88b32c4e037eaf714b79582",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:31.272053+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210203&end_date=20210203&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210203.noaa.json",
+    "size": 18139,
+    "sha256": "b264d66fe9b10cdb3f531045b3d094738cd515550b0e2fb9a422dbe6c1d8af13",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:31.603066+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/035/sc020350.21d.Z",
+    "path": "data/20210204.rinex.Z",
+    "size": 2364969,
+    "sha256": "fe7165aa58f6a81d619e2b889260aced621212fd786f14bce6e08bee6fc24124",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:31.629881+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2143/igs21434.sp3.Z",
+    "path": "data/20210204.sp3.Z",
+    "size": 97151,
+    "sha256": "1e78ae30112076015fba7bc58cc55ca5c55ca42893efe01d275d9603da4e408a",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:31.754673+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210204&end_date=20210204&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210204.noaa.json",
+    "size": 18174,
+    "sha256": "fe11e2d8881c66d25c0ae0d9212163e6533f05dd2d9d94e0c36957e963f666eb",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:31.998586+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/036/sc020360.21d.Z",
+    "path": "data/20210205.rinex.Z",
+    "size": 2379257,
+    "sha256": "54f383d3946cf427fac6630584d6daeba26e8396ad876cb34a93ee8f2b43dafe",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:32.076118+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2143/igs21435.sp3.Z",
+    "path": "data/20210205.sp3.Z",
+    "size": 97073,
+    "sha256": "d5e548246db882e62c092b1a0f04aca5a51102be652901faad97bc3a9b66a31f",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:32.176402+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210205&end_date=20210205&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210205.noaa.json",
+    "size": 18137,
+    "sha256": "cb8495a856f9544e05de0d1a3f0c8a793d019d4e219c7ea9e49924076da70d5b",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:32.462551+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/037/sc020370.21d.Z",
+    "path": "data/20210206.rinex.Z",
+    "size": 2385763,
+    "sha256": "f93b377fb3cbdd2f97e6841253a6b601ef5a4e8e65de9530052d04815fd46e7a",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:32.387790+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2143/igs21436.sp3.Z",
+    "path": "data/20210206.sp3.Z",
+    "size": 97071,
+    "sha256": "e65647512f3ad0316ffcceec615b03ae1975b72d4e41370350d992acbc1bd7cc",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:32.329837+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210206&end_date=20210206&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210206.noaa.json",
+    "size": 18134,
+    "sha256": "7e96b5dd6f027a41323e46e787d95e4649170063903a3e167e0d781dc527d427",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:32.726388+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/038/sc020380.21d.Z",
+    "path": "data/20210207.rinex.Z",
+    "size": 2338445,
+    "sha256": "df577d39b2f1fcffadd8dbdff587da7d0ee31bb5572252ab5fb84cafab33b554",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:32.713928+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2144/igs21440.sp3.Z",
+    "path": "data/20210207.sp3.Z",
+    "size": 97097,
+    "sha256": "3008ea693d926ada3ac1e9358d28271c576c1d7e60b04164e9b923d73a0df014",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:32.619551+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210207&end_date=20210207&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210207.noaa.json",
+    "size": 18150,
+    "sha256": "b0b76b0433ae55a28123018b8b8fb6439d69dd7fda47738ba3fae9519d1bf7ab",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:33.167245+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/039/sc020390.21d.Z",
+    "path": "data/20210208.rinex.Z",
+    "size": 2386641,
+    "sha256": "8b14d87b5260f06fd60483d0cfb701e42f2eb4e15933074e34b4afa34141f6df",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:33.051463+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2144/igs21441.sp3.Z",
+    "path": "data/20210208.sp3.Z",
+    "size": 97173,
+    "sha256": "c32d57e42ad8e21c76b4d9f5819320f32d9fc5729682f7d901f288791b5c4690",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:32.878869+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210208&end_date=20210208&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210208.noaa.json",
+    "size": 18146,
+    "sha256": "2d50d801912e05e839facc135e9d3f154f5df13bf7d0910c635cf2ea076c20f2",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:33.161536+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/040/sc020400.21d.Z",
+    "path": "data/20210209.rinex.Z",
+    "size": 2348801,
+    "sha256": "99997d3d8fb14b47435eeb4c9932da1be39a4586302352450f65cd4f26bab83f",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:33.364766+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2144/igs21442.sp3.Z",
+    "path": "data/20210209.sp3.Z",
+    "size": 97279,
+    "sha256": "279246b4ab64116e23a0d107635c5a25957565e046831f6e1d0af19d89f2e4a1",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:33.209765+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210209&end_date=20210209&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210209.noaa.json",
+    "size": 18144,
+    "sha256": "970ce486fef57ec3ecd105b9692eb5f21a02315a57ede64928da1147bf2d19a0",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:33.671638+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/041/sc020410.21d.Z",
+    "path": "data/20210210.rinex.Z",
+    "size": 2326595,
+    "sha256": "ba73d6da490115bf7028e4d26fa884de74f19c202f9c07b349e3cccac41f2780",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:33.499922+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2144/igs21443.sp3.Z",
+    "path": "data/20210210.sp3.Z",
+    "size": 97141,
+    "sha256": "73bb19047a1fb1eda14db1cb44aed8f3e575514f59e076db7d83609ead89d77e",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:33.364224+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210210&end_date=20210210&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210210.noaa.json",
+    "size": 18141,
+    "sha256": "d56c81a6756e8b2ab410238f0dcf81df83745cc19b5fbc6cb46097c26e87b25c",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:33.651506+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/042/sc020420.21d.Z",
+    "path": "data/20210211.rinex.Z",
+    "size": 2438465,
+    "sha256": "096cfca0b4ce249c9431b2dd88a8a42241d0b56d484c4fdc52a981ceb5d18243",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:34.773101+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2144/igs21444.sp3.Z",
+    "path": "data/20210211.sp3.Z",
+    "size": 97183,
+    "sha256": "12fc76b9efe4914e963f046ef96946f73f32839c93fe5a37b08d2da7e4bd8ef7",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:33.654485+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210211&end_date=20210211&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210211.noaa.json",
+    "size": 18146,
+    "sha256": "1fe66a4ba8dee075bfee4a7ca2f6b7d99c9012e3bfb99221937229a253b98a97",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:33.992160+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/043/sc020430.21d.Z",
+    "path": "data/20210212.rinex.Z",
+    "size": 2445857,
+    "sha256": "872c9e69b94b21f7e516aa1cbec5cd3b77be7d72af5b89c053ea848b20ed7f1a",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:33.988104+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2144/igs21445.sp3.Z",
+    "path": "data/20210212.sp3.Z",
+    "size": 97201,
+    "sha256": "e5b826d4ad214d0c9261d1521acc85b1a156312d3935ba81a451afdec756c2c7",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:33.824533+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210212&end_date=20210212&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210212.noaa.json",
+    "size": 18155,
+    "sha256": "9b78f201299bb0ab205c4aa2796017641a3866e212d93ba0b81653c1dedf71c1",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:34.177553+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/044/sc020440.21d.Z",
+    "path": "data/20210213.rinex.Z",
+    "size": 2404883,
+    "sha256": "418ebc304e1bc81d1d50e59c7e9c00a4f74261b700360c58b7a792a54ab1215a",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:34.324808+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2144/igs21446.sp3.Z",
+    "path": "data/20210213.sp3.Z",
+    "size": 97299,
+    "sha256": "0cf66bf1b9fbe98bb0c23973301dad56de0a7e5e6226885b317cf64a346aac2b",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:34.150724+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210213&end_date=20210213&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210213.noaa.json",
+    "size": 18142,
+    "sha256": "809c1a374d9621e520839b242895908385455574ba29238a013545e344a8e752",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:34.466388+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/rinex/2021/045/sc020450.21d.Z",
+    "path": "data/20210214.rinex.Z",
+    "size": 2391743,
+    "sha256": "b829a1bbc78a6a4d764c418a85c491661204787053efbe314c204f0e525bdcba",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:34.543975+00:00"
+  },
+  {
+    "url": "https://garner.ucsd.edu/pub/products/2145/igs21450.sp3.Z",
+    "path": "data/20210214.sp3.Z",
+    "size": 97227,
+    "sha256": "8aa4226b2a2af4bdc7e4fcd99abd88294d97c33bc05e9118b5a031298c975732",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:34.504148+00:00"
+  },
+  {
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=coast_rh&begin_date=20210214&end_date=20210214&datum=MSL&station=9449880&time_zone=gmt&units=metric&format=json",
+    "path": "data/20210214.noaa.json",
+    "size": 18130,
+    "sha256": "e191c37ca3ff9804acd647e22d1cbc436a3c04f65915f72cad80ff601e52892c",
+    "status": "ok",
+    "checked_at": "2026-11-30T22:55:34.838808+00:00"
+  }
+]

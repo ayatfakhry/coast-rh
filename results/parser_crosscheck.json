@@ -1,0 +1,13 @@
+{
+  "comparator": "georinex",
+  "version": "1.16.2",
+  "scope": "GPS S1/S2/S5 values and exact epoch lookup; deterministic every 37th sample for each satellite on calibration day",
+  "finite_fields_compared": 3866,
+  "max_abs_difference_dbhz": 0,
+  "missing_value_disagreements": 0,
+  "receiver_xyz_difference_m": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

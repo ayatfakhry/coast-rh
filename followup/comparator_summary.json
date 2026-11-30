@@ -1,0 +1,17 @@
+{
+  "package": "gnssrefl",
+  "version": "4.3.1",
+  "scope": "Raw RINEX through native parser, SP3 geometry, arc selection, detrending and retrieval; software-specific QC differs; not certification",
+  "calibration_arcs": 104,
+  "offset_m": 5.337650480769231,
+  "evaluation_arcs": 2803,
+  "days": 27,
+  "rmse_m": 0.17303626471888814,
+  "mae_m": 0.13254699906007303,
+  "bias_m": -0.03714647963034123,
+  "correlation": 0.9796070742151773,
+  "matched_arcs": 2798,
+  "matched_peak_abs_median_m": 0.0049999999999208455,
+  "matched_peak_abs_p95_m": 0.015000000000069846,
+  "matched_peak_abs_max_m": 0.1249999999999627
+}

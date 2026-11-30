@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2021-01-14",
+    "url": "https://garner.ucsd.edu/pub/products/2140/igs21404.sp3.Z",
+    "path": "followup/20210114.sp3.Z",
+    "sha256": "5c2f95179335fe6f9d6b0e240eaee0b0f238b2b10143fa5b0ea701fe42ca286e"
+  },
+  {
+    "date": "2021-01-16",
+    "url": "https://garner.ucsd.edu/pub/products/2140/igs21406.sp3.Z",
+    "path": "followup/20210116.sp3.Z",
+    "sha256": "bfa9bd18f9e4be338e5ed06d8141b7ff0f77997fbaf09bafc0b8a06bd6549ca4"
+  },
+  {
+    "date": "2021-01-18",
+    "url": "https://garner.ucsd.edu/pub/products/2141/igs21411.sp3.Z",
+    "path": "followup/20210118.sp3.Z",
+    "sha256": "b6b07d5b3c7f559746606921f7538519813441572859f588c9fd1f33dcc7a8ff"
+  },
+  {
+    "date": "2021-02-15",
+    "url": "https://garner.ucsd.edu/pub/products/2145/igs21451.sp3.Z",
+    "path": "followup/20210215.sp3.Z",
+    "sha256": "0df8c54acc1ffba973af63c2a4627fc24dd47359eb765537cb385fd22c816747"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "results/summary.json": {
+    "v0_1_commit_sha256": "1e6bacbbf902276d61a5c2020b7a4b2ae5edc688065bceaf1c62b7e9cc91bb7f",
+    "current_sha256": "1e6bacbbf902276d61a5c2020b7a4b2ae5edc688065bceaf1c62b7e9cc91bb7f",
+    "unchanged": true
+  },
+  "results/matched_levels.json": {
+    "v0_1_commit_sha256": "479ea2763f6e3fce1ed741bae50fffe94f06a22d43fc0a25ce5155b4ae48e820",
+    "current_sha256": "479ea2763f6e3fce1ed741bae50fffe94f06a22d43fc0a25ce5155b4ae48e820",
+    "unchanged": true
+  },
+  "results/crosscheck.json": {
+    "v0_1_commit_sha256": "1462a44106792f0b4f64a6a35a7b3fc1e99e3fa2e244513e45e8ca6db8d30a8e",
+    "current_sha256": "1462a44106792f0b4f64a6a35a7b3fc1e99e3fa2e244513e45e8ca6db8d30a8e",
+    "unchanged": true
+  },
+  "PROTOCOL.md": {
+    "v0_1_commit_sha256": "9934765bf397e7d9a1b06efa9ddc689db1a03331dc540578b930873934567c32",
+    "current_sha256": "9934765bf397e7d9a1b06efa9ddc689db1a03331dc540578b930873934567c32",
+    "unchanged": true
+  }
+}

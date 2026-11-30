@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coast RH: reading the tide from reflected GPS signals</title>
+<meta name="description" content="Coastal water levels from GPS signal reflections at Friday Harbor, validated against NOAA's measured tide gauge.">
+<meta property="og:title" content="Coast RH: reading the tide from reflected GPS signals">
+<meta property="og:description" content="Coastal water levels from GPS signal reflections, checked day by day against NOAA's Friday Harbor tide gauge. Open source and reproducible.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="__PAGES__">
+<meta property="og:image" content="__PAGES__social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<style>__CSS__</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top">Coast RH</a>
+  <nav aria-label="Sections">
+    <a href="#day">One day</a><a href="#accuracy">Accuracy</a><a href="#pipeline">Pipeline</a>
+    <a href="#checks">Checks</a><a href="#refine">Refinements</a><a href="#limits">Limits</a>
+    <a class="repo" href="__REPO__">Code</a>
+  </nav>
+</div></header>
+
+<main id="top">
+<header class="hero"><div class="wrap">
+  <p class="station">SC02 GPS station and NOAA gauge 9449880, Friday Harbor, Washington. 19 January to 14 February 2021.</p>
+  <h1>Reading the tide from reflected GPS signals</h1>
+  <p class="lede measure" id="lede"></p>
+</div></header>
+
+<section class="first"><div class="wrap">
+  <div class="chart wide" id="tide"></div>
+  <div class="legend">
+    <span><i class="key water"></i>Water level measured by NOAA</span>
+    <span><i class="key dot"></i>Water level from one GPS reflection arc</span>
+    <span><i class="key ring"></i>GPS arc more than 0.5 m off</span>
+  </div>
+  <p class="small" style="margin-top:14px">Daily RMSE. Pick a day to look at it closely.</p>
+  <div class="strip" id="strip" role="group" aria-label="Evaluation days, coloured by daily RMSE"></div>
+  <div class="strip-scale" id="strip-scale"></div>
+  <dl class="facts" id="facts"></dl>
+  <div id="facts-src"></div>
+</div></section>
+
+<section id="day"><div class="wrap">
+  <h2>One day up close</h2>
+  <p class="measure">Each dot is one satellite arc: a few minutes of signal as a GPS satellite rises or sets over the
+    water. Its reflector height, after one fixed offset, becomes a water level.</p>
+  <div class="controls">
+    <span id="day-label"></span>
+    <div class="seg" role="group" aria-label="GPS band" id="bands">
+      <button aria-pressed="true" data-f="all">All bands</button><button aria-pressed="false" data-f="1">L1</button><button aria-pressed="false" data-f="2">L2</button><button aria-pressed="false" data-f="5">L5</button>
+    </div>
+    <div class="stats" id="day-stats" aria-live="polite"></div>
+  </div>
+  <div class="chart wide" id="daychart"></div>
+</div></section>
+
+<section id="accuracy"><div class="wrap">
+  <h2>How close it gets</h2>
+  <p class="measure" id="acc-text"></p>
+  <div class="two">
+    <div class="chart" id="scatter"></div>
+    <div class="chart" id="hist"></div>
+  </div>
+  <h3 style="margin-top:28px">By GPS band, with the one pooled offset</h3>
+  <div class="table"><table id="band-table"></table></div>
+  <div id="band-src"></div>
+</div></section>
+
+<section id="pipeline"><div class="wrap">
+  <h2>What the pipeline keeps</h2>
+  <p class="measure">Every satellite track that crosses the sea-facing sector is a candidate. These are the checks it must
+    pass, in order, over the 27 evaluation days. None of them looks at the tide gauge.</p>
+  <ol class="funnel" id="funnel"></ol>
+  <div id="funnel-src"></div>
+</div></section>
+
+<section id="checks"><div class="wrap">
+  <h2>Checked against independent software</h2>
+  <p class="measure">The same raw files were also run through gnssrefl, the established open-source GNSS-IR package, with
+    its own parser, orbit handling, arc selection and quality control. Orbit and geometry refinements were tried too.</p>
+  <div class="two">
+    <div class="chart" id="check-chart"></div>
+    <div class="table"><table id="check-table"></table></div>
+  </div>
+  <div id="check-src"></div>
+</div></section>
+
+<section id="refine"><div class="wrap">
+  <h2>Simple refinements</h2>
+  <div class="posthoc measure">Added after the frozen evaluation. They use no tide-gauge data to accept or reject an arc,
+    but they were looked at with the result known, so they are ideas to test on a new period, not a new score.
+    The frozen result above does not change.</div>
+  <div class="controls">
+    <label class="toggle"><input type="checkbox" id="perband"> One offset per GPS band (from 15 January only)</label>
+    <label class="toggle"><input type="checkbox" id="screen-on"> Robust screening</label>
+    <label class="toggle">k <input type="range" id="k" min="2" max="5" step="0.5" value="3" aria-label="Screening threshold k"> <b id="k-val"></b></label>
+  </div>
+  <div class="readout" id="readout"></div>
+  <div class="chart wide" id="k-chart"></div>
+  <p class="small" id="refine-note"></p>
+</div></section>
+
+<section id="limits"><div class="wrap limits">
+  <h2>Limits</h2>
+  <div class="measure" id="limits-text"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>Coast RH __VERSION__. Engineering reproduction of an established method (GNSS interferometric reflectometry); no
+    new retrieval method is claimed. Station data: SOPAC/UNAVCO, SC02. Orbits: IGS final products. Reference: NOAA CO-OPS
+    verified six-minute water levels, MSL. Comparison software: gnssrefl (Larson 2024, GPS Solutions 28, 165).</p>
+  <p>Code, protocol and every result file: <a href="__REPO__">__REPO__</a>. Every number on this page is read from the
+    repository's result files when the page is built.</p>
+</div></footer>
+<script>__SCREEN__</script>
+<script>window.DATA = __DATA__;</script>
+<script>__APP__</script>
+</body>
+</html>

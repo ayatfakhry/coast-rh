@@ -1,0 +1,71 @@
+{
+    "station": "sc02",
+    "lat": 48.546195,
+    "lon": -123.00761,
+    "ht": -15.0315,
+    "Hortho": [
+        5.8185
+    ],
+    "apriori_rh": 5,
+    "minH": 3,
+    "maxH": 12,
+    "e1": 5,
+    "e2": 13,
+    "NReg": [
+        3,
+        12
+    ],
+    "PkNoise": 3,
+    "polyV": 2,
+    "pele": [
+        5,
+        13
+    ],
+    "ediff": 2,
+    "desiredP": 0.005,
+    "lsp_method": "fast",
+    "azval2": [
+        60,
+        220
+    ],
+    "freqs": [
+        1,
+        2,
+        20,
+        5
+    ],
+    "reqAmp": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "refraction": false,
+    "overwriteResults": true,
+    "seekRinex": false,
+    "wantCompression": false,
+    "plt_screen": false,
+    "onesat": null,
+    "include_geo": false,
+    "exclude_satellites": [],
+    "screenstats": false,
+    "pltname": "sc02_lsp.png",
+    "delTmax": 60,
+    "gzip": false,
+    "ellist": [],
+    "refr_model": 1,
+    "daily_avg_reqtracks": null,
+    "daily_avg_medfilter": null,
+    "subdaily_alt_sigma": null,
+    "subdaily_ampl": null,
+    "subdaily_delta_out": null,
+    "subdaily_knots": null,
+    "subdaily_sigma": null,
+    "subdaily_spline_outlier1": null,
+    "subdaily_spline_outlier2": null,
+    "subdaily_subdir": null,
+    "stream": null,
+    "samplerate": null,
+    "snr": null,
+    "dec": null
+}
