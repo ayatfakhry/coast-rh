@@ -1,0 +1,23 @@
+name: Assemble Coast RH release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode and unpack release archive
+        run: |
+          cat release-part-* | base64 -d > assembled.zip
+          unzip -o assembled.zip
+          rm -f assembled.zip release-part-* .github/workflows/assemble-release.yml
+          git config user.name "ayatfakhry"
+          git config user.email "144401743+ayatfakhry@users.noreply.github.com"
+          git add -A
+          git commit -m "Add verified Coast RH release files"
+          git push
